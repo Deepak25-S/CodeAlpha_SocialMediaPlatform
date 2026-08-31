@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feed - Social Media Platform</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="feed-header">
+      <h2>Feed</h2>
+      <div>
+        <a href="messages.html">Messages</a> | 
+        <a href="profile.html">Profile</a> | 
+        <a href="#" id="logout-btn">Logout</a>
+      </div>
+    </div>
+
+    <form id="post-form">
+      <input type="text" id="post-text" placeholder="What's on your mind?" required>
+      <input type="file" id="post-image" accept="image/*">
+      <div style="text-align: right;">
+        <button type="submit">Post</button>
+      </div>
+    </form>
+
+    <div id="posts-container"></div>
+  </div>
+
+  <script src="js/feed.js"></script>
+</body>
+</html>

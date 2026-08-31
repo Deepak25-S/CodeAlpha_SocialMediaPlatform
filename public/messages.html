@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Messages</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container" style="max-width: 800px; margin: 30px auto; padding: 0 15px;">
+    <div class="feed-header">
+      <h2>Messages</h2>
+      <div>
+        <a href="index.html">Feed</a> | 
+        <a href="profile.html">Profile</a>
+      </div>
+    </div>
+
+    <div style="display: flex; gap: 20px;">
+      <!-- Search & User List Sidebar -->
+      <div style="width: 35%; background-color: #112240; padding: 15px; border-radius: 8px; border: 1px solid #233554;">
+        <input type="text" id="search-input" placeholder="Search users..." style="margin-bottom: 10px;">
+        <div id="user-results" style="max-height: 400px; overflow-y: auto;"></div>
+      </div>
+
+      <!-- Chat Window -->
+      <div style="width: 65%; background-color: #112240; padding: 15px; border-radius: 8px; border: 1px solid #233554; display: flex; flex-direction: column; justify-content: space-between; height: 450px;">
+        <h3 id="chat-header" style="padding-bottom: 10px; border-bottom: 1px solid #233554; font-size: 16px;">Select a user to chat</h3>
+        
+        <div id="chat-box" style="flex-grow: 1; overflow-y: auto; margin: 15px 0; display: flex; flex-direction: column; gap: 10px;"></div>
+
+        <form id="message-form" style="display: flex; gap: 10px;">
+          <input type="text" id="message-input" placeholder="Type a message..." required style="margin-bottom: 0;">
+          <button type="submit" style="width: auto;">Send</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/messages.js"></script>
+</body>
+</html>

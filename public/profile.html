@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile - Social Media Platform</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container" style="max-width: 500px; margin: 40px auto;">
+    <div style="margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center;">
+      <a href="index.html" style="color: #1877f2; text-decoration: none; font-weight: 600;">← Back to Feed</a>
+      <a href="#" id="logout-btn" style="color: #8892b0; text-decoration: none;">Logout</a>
+    </div>
+
+    <div class="profile-card" style="text-align: center; padding: 30px 20px;">
+      <div style="position: relative; display: inline-block; margin-bottom: 15px;">
+        <img id="profile-pic" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 24 24' fill='%23ccc'><path d='M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z'/></svg>" alt="Profile Picture" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid #233554; background-color: #0a192f;">
+      </div>
+
+      <div style="margin-bottom: 15px;">
+        <button id="change-photo-btn" style="background-color: #1877f2; font-size: 13px; padding: 6px 14px;">Change Photo</button>
+      </div>
+
+      <form id="upload-form" style="display: none; margin-bottom: 20px; background: #0a192f; padding: 15px; border-radius: 6px; border: 1px solid #233554;">
+        <input type="file" id="photo-input" accept="image/*" required style="margin-bottom: 10px;">
+        <button type="submit" style="width: 100%; font-size: 13px;">Upload Photo</button>
+      </form>
+
+      <h2 id="profile-name" style="color: #e6f1ff; font-size: 22px; margin-bottom: 4px;">Loading...</h2>
+      <p id="profile-email" style="color: #8892b0; font-size: 14px; margin-bottom: 20px;">loading@example.com</p>
+
+      <div style="border-top: 1px solid #233554; padding-top: 15px; display: flex; justify-content: center; gap: 40px; color: #e6f1ff;">
+        <div>
+          <span style="color: #8892b0; font-size: 14px;">Followers: </span>
+          <strong id="followers-count" style="font-size: 16px;">0</strong>
+        </div>
+        <div>
+          <span style="color: #8892b0; font-size: 14px;">Following: </span>
+          <strong id="following-count" style="font-size: 16px;">0</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/profile.js"></script>
+</body>
+</html>
